@@ -1,0 +1,15 @@
+[project]
+title = AI Defold Training Runner
+version = 1.0
+
+[bootstrap]
+main_collection = /main/main.collectionc
+
+[display]
+width = 1280
+height = 720
+high_dpi = 1
+
+[physics]
+type = 2D
+
